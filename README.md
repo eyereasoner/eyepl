@@ -3,11 +3,12 @@
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23806469-blue.svg)](https://doi.org/10.5281/zenodo.23806469)
 [![crates.io](https://img.shields.io/crates/v/eyepl.svg)](https://crates.io/crates/eyepl)
 
-> **eyepl is retired.** It is no longer developed. Development continues in
-> [eyemind](https://github.com/eyereasoner/eyemind), which reads Prolog (`.pl`)
-> programs as described in its [Prolog reference](https://eyereasoner.github.io/eyemind/PL-SPEC)
-> and checks their proofs. eyepl's examples continue there as
-> [Prolog examples](https://eyereasoner.github.io/eyemind/examples/).
+> [!NOTE]
+> New development is happening in
+> [eyemind](https://github.com/eyereasoner/eyemind).
+> `eyemind program.pl` compiles and runs a Prolog program of its
+> [pure subset](https://eyereasoner.github.io/eyemind/PL-SPEC), and
+> `eyemind --program program.pl` prints the compiled program.
 
 **Version 0.3.10**
 

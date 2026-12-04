@@ -168,12 +168,3 @@ footer {
     font-size: 23px;
   }
 }
-
-/* The notice that eyepl is retired, above every page. */
-.retired {
-  margin: 20px 0 0;
-  padding: 12px 16px;
-  border: 1px solid #8799a5;
-  border-left: 4px solid #c27c0e;
-  border-radius: 8px;
-}
